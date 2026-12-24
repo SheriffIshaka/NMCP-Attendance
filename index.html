@@ -3,76 +3,68 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Attendance Tracker · NMCP</title>
+  <title>Attendance Tracker NMCP</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="phone">
     <!-- HEADER -->
     <header class="app-header">
-      <div class="logo-placeholder"><span>LOGO</span></div>
+      <img
+        class="logo"
+        src="MoH-Sierra-Leone.png"
+        alt="Ministry of Health, Government of Sierra Leone"
+      />
       <h1 class="header-title">National Malaria Control Programme Register</h1>
     </header>
 
     <!-- BODY -->
     <main class="app-body">
       <form id="attendanceForm" class="card-grid" novalidate>
-        <!-- 1 -->
         <div class="card">
           <label class="card-label" for="firstName">First Name</label>
           <input class="card-value" id="firstName" name="firstName" type="text" placeholder="—" required />
         </div>
-        <!-- 2 -->
         <div class="card">
           <label class="card-label" for="lastName">Last Name</label>
           <input class="card-value" id="lastName" name="lastName" type="text" placeholder="—" required />
         </div>
-        <!-- 3 -->
         <div class="card">
           <label class="card-label" for="otherName">Other Name</label>
           <input class="card-value" id="otherName" name="otherName" type="text" placeholder="—" />
         </div>
-        <!-- 4 -->
         <div class="card">
           <label class="card-label" for="email">Email</label>
           <input class="card-value" id="email" name="email" type="email" placeholder="—" required />
         </div>
-        <!-- 5 -->
         <div class="card">
           <label class="card-label" for="phone">Phone Number</label>
           <input class="card-value" id="phone" name="phone" type="tel" placeholder="—" required />
         </div>
-        <!-- 6 -->
         <div class="card">
           <label class="card-label" for="organization">Organisation</label>
           <input class="card-value" id="organization" name="organization" type="text" placeholder="—" required />
         </div>
-        <!-- 7 -->
         <div class="card">
           <label class="card-label" for="event">Event / Program</label>
           <input class="card-value" id="event" name="event" type="text" placeholder="—" required />
         </div>
-        <!-- 8 -->
         <div class="card">
           <label class="card-label" for="activity">Activity</label>
           <input class="card-value" id="activity" name="activity" type="text" placeholder="—" required />
         </div>
-        <!-- 9 -->
         <div class="card">
           <label class="card-label" for="venue">Venue</label>
           <input class="card-value" id="venue" name="venue" type="text" placeholder="—" required />
         </div>
-        <!-- 10 -->
         <div class="card">
           <label class="card-label" for="clockIn">Clock In</label>
           <input class="card-value" id="clockIn" name="clockIn" type="time" required />
         </div>
-        <!-- 11 -->
         <div class="card">
           <label class="card-label" for="clockOut">Clock Out</label>
           <input class="card-value" id="clockOut" name="clockOut" type="time" />
         </div>
-        <!-- 12: Submit -->
         <button type="submit" class="card submit-card" id="submitBtn">
           <span class="card-label">Submit</span>
         </button>
