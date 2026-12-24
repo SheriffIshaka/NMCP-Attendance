@@ -39,6 +39,14 @@ body {
   gap: 8px;
 }
 
+.logo {
+  display: block;
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 .logo-placeholder {
   width: 56px;
   height: 56px;
@@ -234,6 +242,7 @@ body {
 @media (max-width: 420px) {
   .phone { height: 720px; border-width: 5px; border-radius: 40px; }
   .header-title { font-size: 0.95rem; }
+  .logo { width: 62px; height: 62px; }
   .logo-placeholder { width: 48px; height: 48px; font-size: 0.55rem; }
   .card { min-height: 54px; padding: 8px 5px; }
   .card-label { font-size: 0.58rem; }
@@ -244,6 +253,7 @@ body {
 @media (max-width: 360px) {
   .phone { height: 660px; border-radius: 32px; }
   .header-title { font-size: 0.82rem; }
+  .logo { width: 56px; height: 56px; }
   .logo-placeholder { width: 42px; height: 42px; font-size: 0.5rem; }
   .card { min-height: 48px; padding: 6px 4px; }
   .card-label { font-size: 0.52rem; }
