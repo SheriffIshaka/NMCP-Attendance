@@ -62,19 +62,12 @@
           <label class="card-label" for="venue">Venue</label>
           <input class="card-value" id="venue" name="venue" type="text" placeholder="—" required />
         </div>
-        <!-- 10 -->
-        <div class="card">
-          <label class="card-label" for="clockIn">Clock In</label>
-          <input class="card-value" id="clockIn" name="clockIn" type="time" required />
-        </div>
-        <!-- 11 -->
-        <div class="card">
-          <label class="card-label" for="clockOut">Clock Out</label>
-          <input class="card-value" id="clockOut" name="clockOut" type="time" />
-        </div>
-        <!-- 12: Submit -->
-        <button type="submit" class="card submit-card" id="submitBtn">
-          <span class="card-label">Submit</span>
+        <p class="schedule">Sierra Leone time: sign in through 10:30 AM; sign out from 5:00 PM. For sign-out, enter the same email, event, activity and venue used to sign in.</p>
+        <button type="submit" name="action" value="signIn" class="card submit-card" id="signInBtn">
+          <span class="card-label">Sign in</span>
+        </button>
+        <button type="submit" name="action" value="signOut" class="card submit-card" id="signOutBtn">
+          <span class="card-label">Sign out</span>
         </button>
       </form>
 
